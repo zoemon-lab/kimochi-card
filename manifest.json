@@ -1,0 +1,27 @@
+{
+  "name": "キモチカード｜気持ちをカードで伝える",
+  "short_name": "キモチカード",
+  "description": "話すのがむずかしいとき、カードをえらんで「いまの気持ち」と「してほしいこと」を見せられます。気持ちは6まい・16まい・28まいから選べて、強さ、体のようす、読み上げ、英語と中国語の表示つき。紙に刷って持ち歩くカードにもなります。名前は入れず",
+  "id": "/kimochi-card/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#db2777",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
